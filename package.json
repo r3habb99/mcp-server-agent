@@ -36,7 +36,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.3",
     "fs-extra": "^11.2.0",
-    "glob": "^11.0.3",
+    "glob": "^11.1.0",
     "node-cron": "^3.0.3",
     "systeminformation": "^5.21.22",
     "winston": "^3.11.0",
