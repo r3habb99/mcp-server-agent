@@ -34,7 +34,7 @@
   "author": "Rishabh Prajapati",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.3",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "fs-extra": "^11.2.0",
     "glob": "^11.0.3",
     "node-cron": "^3.0.3",
